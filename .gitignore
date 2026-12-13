@@ -1,0 +1,14 @@
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+# local work
+__pycache__/
+*.pyc
+*.tmp
+
+# Release assets (PDFs, zips) live in GitHub Releases, never in git
+*.pdf
+*.zip

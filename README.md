@@ -27,3 +27,7 @@ Accessibility, inclusive mobility, public space, safety and care, ageing, childr
 Creative Director: [Charith Perera](https://www.charithperera.net/)
 
 Developed in collaboration with IEEE Smart Cities.
+
+## Place in the IoT Class ecosystem
+
+This repo is the public download point of the Smart Cities EDI kids book, one of the IoT Kids repos in the IoT Class ecosystem. The book source, tools and website live in [smartcities-edi-kids-book](https://github.com/ngcharithperera/smartcities-edi-kids-book); the PDFs and companions are assets of this repo's GitHub Releases, so git holds only the landing text and release notes. The IoT Kids books themselves live in [iot-kids-books](https://github.com/ngcharithperera/iot-kids-books). Every tracked path is explained in LEDGER.tsv.
